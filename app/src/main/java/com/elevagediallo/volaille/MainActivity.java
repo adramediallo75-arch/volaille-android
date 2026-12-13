@@ -25,6 +25,10 @@ public class MainActivity extends AppCompatActivity {
         c.setText("Appeler 76 567 70 43");
         c.setOnClickListener(v -> startActivity(new Intent(Intent.ACTION_DIAL, Uri.parse("tel:+221765677043"))));
         l.addView(c);
+        Button a = new Button(this);
+        a.setText("Administrateur");
+        a.setOnClickListener(v -> startActivity(new Intent(this, AdminActivity.class)));
+        l.addView(a);
         setContentView(l);
     }
 }
