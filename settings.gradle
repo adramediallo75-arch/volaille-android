@@ -1,2 +1,3 @@
+
 rootProject.name = "ElevageDialloVolaille"
-include ':app
+include ":app"
