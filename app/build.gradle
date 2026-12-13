@@ -1,13 +1,13 @@
-plugins { id 'com.android.application' }
+plugins { id "com.android.application" }
 android {
-    namespace 'com.elevagediallo.volaille'
+    namespace "com.elevagediallo.volaille"
     compileSdk 34
     defaultConfig {
-        applicationId 'com.elevagediallo.volaille'
+        applicationId "com.elevagediallo.volaille"
         minSdk 24
         targetSdk 34
         versionCode 1
-        versionName '1.0'
+        versionName "1.0"
     }
     buildTypes { release { minifyEnabled false } }
     compileOptions {
@@ -16,6 +16,6 @@ android {
     }
 }
 dependencies {
-    implementation 'androidx.appcompat:appcompat:1.6.1'
-    implementation 'com.google.android.material:material:1.11.0'
+    implementation "androidx.appcompat:appcompat:1.6.1"
+    implementation "com.google.android.material:material:1.11.0"
 }
